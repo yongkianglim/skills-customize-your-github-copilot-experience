@@ -98,5 +98,20 @@
         }
       ]
     }
+    ,
+    {
+      "id": "frontend-integration",
+      "title": "Frontend Integration",
+      "description": "Build a frontend UI that consumes the FastAPI backend (CRUD operations).",
+      "path": "assignments/frontend-integration",
+      "dueDate": "2026-09-22",
+      "attachments": [
+        {
+          "name": "Frontend",
+          "file": "frontend/index.html",
+          "type": "html"
+        }
+      ]
+    }
   ]
 }

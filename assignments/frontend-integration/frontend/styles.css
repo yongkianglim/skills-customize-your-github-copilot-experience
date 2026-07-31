@@ -1,0 +1,10 @@
+body{ font-family: system-ui, Arial, sans-serif; padding:24px; }
+main{ max-width:780px; margin:0 auto }
+form{ display:flex; gap:8px; margin-bottom:16px }
+input{ padding:6px 8px }
+button{ padding:6px 8px }
+#items li{ margin:8px 0; padding:8px; border:1px solid #eee; list-style:none }
+.controls{ margin-top:8px }
+#messages{ min-height:20px; margin-bottom:8px }
+.error{ color:#b00020 }
+.success{ color:green }
