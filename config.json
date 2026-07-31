@@ -78,5 +78,25 @@
         }
       ]
     }
+    ,
+    {
+      "id": "deployment-docker",
+      "title": "Deployment & Docker",
+      "description": "Containerize and deploy a Python web app using Docker, docker-compose, and a CI workflow.",
+      "path": "assignments/deployment-docker",
+      "dueDate": "2026-09-15",
+      "attachments": [
+        {
+          "name": "Dockerfile",
+          "file": "Dockerfile",
+          "type": "text"
+        },
+        {
+          "name": "docker-compose",
+          "file": "docker-compose.yml",
+          "type": "text"
+        }
+      ]
+    }
   ]
 }

@@ -54,3 +54,43 @@ Manually verify endpoints using `curl`, `httpie`, or the automatic Swagger UI at
 ## Starter Code
 
 See the attached `starter-code.py` for a minimal FastAPI app to get started.
+
+## Example curl commands
+
+Assuming the app is running at http://localhost:8000 (uvicorn default or `docker-compose up`):
+
+- List items:
+
+```bash
+curl -s http://localhost:8000/items
+```
+
+- Create an item:
+
+```bash
+curl -s -X POST http://localhost:8000/items \
+  -H "Content-Type: application/json" \
+  -d '{"name":"Ball","description":"A small ball","price":3.5}'
+```
+
+- Get an item:
+
+```bash
+curl -s http://localhost:8000/items/1
+```
+
+- Update an item:
+
+```bash
+curl -s -X PUT http://localhost:8000/items/1 \
+  -H "Content-Type: application/json" \
+  -d '{"name":"Ball","description":"Updated","price":4.0}'
+```
+
+- Delete an item:
+
+```bash
+curl -s -X DELETE http://localhost:8000/items/1 -i
+```
+
+You can also open the interactive API docs at `http://localhost:8000/docs`.
