@@ -1,6 +1,6 @@
 ---
 description: "Instructions to use whenever creating or editing assignment markdown files to ensure consistency and clarity for students."
-applyTo: "assignments/**/*.md"
+applyTo: "assignments/games-in-python/**/*"
 ---
 
 # Assignment Markdown Structure Guidelines
